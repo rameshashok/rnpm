@@ -1,0 +1,16 @@
+[package]
+name = "rnpm-installer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rnpm-registry = { path = "../registry" }
+rnpm-resolver = { path = "../resolver" }
+tokio = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+futures = { workspace = true }
+flate2 = { workspace = true }
+tar = { workspace = true }
+indicatif = { workspace = true }
+bytes = { workspace = true }

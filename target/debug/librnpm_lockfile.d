@@ -1,0 +1,1 @@
+C:\Users\conta\Desktop\projects\rnpm\target\debug\librnpm_lockfile.rlib: C:\Users\conta\Desktop\projects\rnpm\crates\lockfile\src\lib.rs C:\Users\conta\Desktop\projects\rnpm\crates\registry\src\lib.rs C:\Users\conta\Desktop\projects\rnpm\crates\resolver\src\lib.rs

@@ -1,0 +1,13 @@
+[package]
+name = "rnpm-resolver"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rnpm-registry = { path = "../registry" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+semver = { workspace = true }
+anyhow = { workspace = true }
+dashmap = { workspace = true }

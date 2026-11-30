@@ -1,0 +1,22 @@
+[package]
+name = "rnpm"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "rnpm"
+path = "src/main.rs"
+
+[dependencies]
+rnpm-registry = { path = "../registry" }
+rnpm-resolver = { path = "../resolver" }
+rnpm-installer = { path = "../installer" }
+rnpm-lockfile = { path = "../lockfile" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+semver = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
+console = { workspace = true }
+indicatif = { workspace = true }
